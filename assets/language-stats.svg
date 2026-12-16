@@ -30,16 +30,16 @@
   
   <g clip-path="url(#barClip)">
     <rect x="20" y="52" width="780" height="14" fill="#21262d" />
-    <rect x="20" y="52" width="286.2696305096224" height="14" fill="#4F5D95" class="bar-grow" style="animation-delay: 0s;" />
-<rect x="306.2696305096224" y="52" width="157.7573325715994" height="14" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.1s;" />
-<rect x="464.02696308122177" y="52" width="131.06331025638622" height="14" fill="#00ADD8" class="bar-grow" style="animation-delay: 0.2s;" />
-<rect x="595.090273337608" y="52" width="34.277550040986576" height="14" fill="#dea584" class="bar-grow" style="animation-delay: 0.30000000000000004s;" />
-<rect x="629.3678233785946" y="52" width="19.436562502174905" height="14" fill="#f7523f" class="bar-grow" style="animation-delay: 0.4s;" />
-<rect x="648.8043858807695" y="52" width="16.763997541713557" height="14" fill="#3178c6" class="bar-grow" style="animation-delay: 0.5s;" />
-<rect x="665.5683834224831" y="52" width="12.01518364071496" height="14" fill="#3572A5" class="bar-grow" style="animation-delay: 0.6000000000000001s;" />
-<rect x="677.5835670631981" y="52" width="0.33344367985267226" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.7000000000000001s;" />
-<rect x="677.9170107430507" y="52" width="0.2916083287616185" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.8s;" />
-<rect x="678.2086190718123" y="52" width="0.18946870571702895" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.9s;" />
+    <rect x="20" y="52" width="284.2150589998605" height="14" fill="#4F5D95" class="bar-grow" style="animation-delay: 0s;" />
+<rect x="304.2150589998605" y="52" width="159.07467507472856" height="14" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.1s;" />
+<rect x="463.2897340745891" y="52" width="130.12266229890474" height="14" fill="#00ADD8" class="bar-grow" style="animation-delay: 0.2s;" />
+<rect x="593.4123963734938" y="52" width="34.03153834350656" height="14" fill="#dea584" class="bar-grow" style="animation-delay: 0.30000000000000004s;" />
+<rect x="627.4439347170004" y="52" width="19.297065317323046" height="14" fill="#f7523f" class="bar-grow" style="animation-delay: 0.4s;" />
+<rect x="646.7410000343234" y="52" width="16.643681489753707" height="14" fill="#3178c6" class="bar-grow" style="animation-delay: 0.5s;" />
+<rect x="663.3846815240771" y="52" width="11.928950064527283" height="14" fill="#3572A5" class="bar-grow" style="animation-delay: 0.6000000000000001s;" />
+<rect x="675.3136315886044" y="52" width="0.33105053782249655" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.7000000000000001s;" />
+<rect x="675.6446821264269" y="52" width="0.2895154411464834" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.8s;" />
+<rect x="675.9341975675734" y="52" width="0.1881088793042004" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.9s;" />
 
   </g>
   
@@ -47,15 +47,15 @@
     
       <circle cx="25" cy="95" r="4" fill="#4F5D95" class="legend-fade" style="animation-delay: 0.5s;" />
       <text x="35" y="100" class="langName legend-fade" style="animation-delay: 0.5s;">PHP</text>
-      <text x="120" y="100" class="langPct legend-fade" style="animation-delay: 0.5s;">36.7%</text>
+      <text x="120" y="100" class="langPct legend-fade" style="animation-delay: 0.5s;">36.4%</text>
     
       <circle cx="220" cy="95" r="4" fill="#f1e05a" class="legend-fade" style="animation-delay: 0.6s;" />
       <text x="230" y="100" class="langName legend-fade" style="animation-delay: 0.6s;">JavaScript</text>
-      <text x="315" y="100" class="langPct legend-fade" style="animation-delay: 0.6s;">20.2%</text>
+      <text x="315" y="100" class="langPct legend-fade" style="animation-delay: 0.6s;">20.4%</text>
     
       <circle cx="415" cy="95" r="4" fill="#00ADD8" class="legend-fade" style="animation-delay: 0.7s;" />
       <text x="425" y="100" class="langName legend-fade" style="animation-delay: 0.7s;">Go</text>
-      <text x="510" y="100" class="langPct legend-fade" style="animation-delay: 0.7s;">16.8%</text>
+      <text x="510" y="100" class="langPct legend-fade" style="animation-delay: 0.7s;">16.7%</text>
     
       <circle cx="610" cy="95" r="4" fill="#dea584" class="legend-fade" style="animation-delay: 0.8s;" />
       <text x="620" y="100" class="langName legend-fade" style="animation-delay: 0.8s;">Rust</text>
