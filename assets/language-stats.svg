@@ -30,16 +30,16 @@
   
   <g clip-path="url(#barClip)">
     <rect x="20" y="52" width="780" height="14" fill="#21262d" />
-    <rect x="20" y="52" width="284.2150589998605" height="14" fill="#4F5D95" class="bar-grow" style="animation-delay: 0s;" />
-<rect x="304.2150589998605" y="52" width="159.07467507472856" height="14" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.1s;" />
-<rect x="463.2897340745891" y="52" width="130.12266229890474" height="14" fill="#00ADD8" class="bar-grow" style="animation-delay: 0.2s;" />
-<rect x="593.4123963734938" y="52" width="34.03153834350656" height="14" fill="#dea584" class="bar-grow" style="animation-delay: 0.30000000000000004s;" />
-<rect x="627.4439347170004" y="52" width="19.297065317323046" height="14" fill="#f7523f" class="bar-grow" style="animation-delay: 0.4s;" />
-<rect x="646.7410000343234" y="52" width="16.643681489753707" height="14" fill="#3178c6" class="bar-grow" style="animation-delay: 0.5s;" />
-<rect x="663.3846815240771" y="52" width="11.928950064527283" height="14" fill="#3572A5" class="bar-grow" style="animation-delay: 0.6000000000000001s;" />
-<rect x="675.3136315886044" y="52" width="0.33105053782249655" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.7000000000000001s;" />
-<rect x="675.6446821264269" y="52" width="0.2895154411464834" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.8s;" />
-<rect x="675.9341975675734" y="52" width="0.1881088793042004" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.9s;" />
+    <rect x="20" y="52" width="304.2569528185546" height="14" fill="#4F5D95" class="bar-grow" style="animation-delay: 0s;" />
+<rect x="324.2569528185546" y="52" width="143.7490795960659" height="14" fill="#f1e05a" class="bar-grow" style="animation-delay: 0.1s;" />
+<rect x="468.00603241462056" y="52" width="139.29847652344841" height="14" fill="#00ADD8" class="bar-grow" style="animation-delay: 0.2s;" />
+<rect x="607.3045089380689" y="52" width="36.43132841925941" height="14" fill="#dea584" class="bar-grow" style="animation-delay: 0.30000000000000004s;" />
+<rect x="643.7358373573284" y="52" width="20.657829716870165" height="14" fill="#f7523f" class="bar-grow" style="animation-delay: 0.4s;" />
+<rect x="664.3936670741986" y="52" width="17.81733815081744" height="14" fill="#3178c6" class="bar-grow" style="animation-delay: 0.5s;" />
+<rect x="682.211005225016" y="52" width="12.77013966019145" height="14" fill="#3572A5" class="bar-grow" style="animation-delay: 0.6000000000000001s;" />
+<rect x="694.9811448852075" y="52" width="0.3543951127053612" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.7000000000000001s;" />
+<rect x="695.3355399979129" y="52" width="0.3099311001574757" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.8s;" />
+<rect x="695.6454710980703" y="52" width="0.20137368729373825" height="14" fill="#8b949e" class="bar-grow" style="animation-delay: 0.9s;" />
 
   </g>
   
@@ -47,31 +47,31 @@
     
       <circle cx="25" cy="95" r="4" fill="#4F5D95" class="legend-fade" style="animation-delay: 0.5s;" />
       <text x="35" y="100" class="langName legend-fade" style="animation-delay: 0.5s;">PHP</text>
-      <text x="120" y="100" class="langPct legend-fade" style="animation-delay: 0.5s;">36.4%</text>
+      <text x="120" y="100" class="langPct legend-fade" style="animation-delay: 0.5s;">39.0%</text>
     
       <circle cx="220" cy="95" r="4" fill="#f1e05a" class="legend-fade" style="animation-delay: 0.6s;" />
       <text x="230" y="100" class="langName legend-fade" style="animation-delay: 0.6s;">JavaScript</text>
-      <text x="315" y="100" class="langPct legend-fade" style="animation-delay: 0.6s;">20.4%</text>
+      <text x="315" y="100" class="langPct legend-fade" style="animation-delay: 0.6s;">18.4%</text>
     
       <circle cx="415" cy="95" r="4" fill="#00ADD8" class="legend-fade" style="animation-delay: 0.7s;" />
       <text x="425" y="100" class="langName legend-fade" style="animation-delay: 0.7s;">Go</text>
-      <text x="510" y="100" class="langPct legend-fade" style="animation-delay: 0.7s;">16.7%</text>
+      <text x="510" y="100" class="langPct legend-fade" style="animation-delay: 0.7s;">17.9%</text>
     
       <circle cx="610" cy="95" r="4" fill="#dea584" class="legend-fade" style="animation-delay: 0.8s;" />
       <text x="620" y="100" class="langName legend-fade" style="animation-delay: 0.8s;">Rust</text>
-      <text x="705" y="100" class="langPct legend-fade" style="animation-delay: 0.8s;">4.4%</text>
+      <text x="705" y="100" class="langPct legend-fade" style="animation-delay: 0.8s;">4.7%</text>
     
       <circle cx="25" cy="135" r="4" fill="#f7523f" class="legend-fade" style="animation-delay: 0.9s;" />
       <text x="35" y="140" class="langName legend-fade" style="animation-delay: 0.9s;">Blade</text>
-      <text x="120" y="140" class="langPct legend-fade" style="animation-delay: 0.9s;">2.5%</text>
+      <text x="120" y="140" class="langPct legend-fade" style="animation-delay: 0.9s;">2.6%</text>
     
       <circle cx="220" cy="135" r="4" fill="#3178c6" class="legend-fade" style="animation-delay: 1s;" />
       <text x="230" y="140" class="langName legend-fade" style="animation-delay: 1s;">TypeScript</text>
-      <text x="315" y="140" class="langPct legend-fade" style="animation-delay: 1s;">2.1%</text>
+      <text x="315" y="140" class="langPct legend-fade" style="animation-delay: 1s;">2.3%</text>
     
       <circle cx="415" cy="135" r="4" fill="#3572A5" class="legend-fade" style="animation-delay: 1.1s;" />
       <text x="425" y="140" class="langName legend-fade" style="animation-delay: 1.1s;">Python</text>
-      <text x="510" y="140" class="langPct legend-fade" style="animation-delay: 1.1s;">1.5%</text>
+      <text x="510" y="140" class="langPct legend-fade" style="animation-delay: 1.1s;">1.6%</text>
     
       <circle cx="610" cy="135" r="4" fill="#8b949e" class="legend-fade" style="animation-delay: 1.2000000000000002s;" />
       <text x="620" y="140" class="langName legend-fade" style="animation-delay: 1.2000000000000002s;">PLpgSQL</text>
